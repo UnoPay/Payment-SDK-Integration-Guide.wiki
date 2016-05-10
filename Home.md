@@ -1,1 +1,1 @@
-Welcome to the Payment-SDK-Integration-Guide wiki!
+Welcome to the UnoPay which enables you to accept payment via wallets like PayU, Mobikwik , Citrus , Oxigen etc!
