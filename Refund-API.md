@@ -2,14 +2,19 @@
 
 Client can request for refund on the transaction 
 
-### POST   https://dev-bs.unopay.in/api/v1/refund
+### POST  /refund
+
+<br/>
+Sandbox Url: https://dev-bs.unopay.in/api/v1/ <br/>
+Production Url: https://bs.unopay.in/api/v1/
+<br/>
 
 **Description:**
 This is called from Third Party app server for refund. Expected response contains refund Id , refund status. 
 
 **Request:**
 **Request Header:**
-x-checksum:  hmac(sha256, (MerchantServerApiKey | <data> | MerchantServerApiKey ))
+x-checksum:  hmac(sha256, (MerchantServerApiKey | {data block in request} | MerchantServerApiKey ))
 
 **Request Body:**
 <pre>
