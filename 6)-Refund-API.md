@@ -50,7 +50,7 @@ HTTP Response Codes:<br/>
 
 
 **Response body:**  <br/>
-<b>status </b> field can have following values:
+<b><i>status</i> </b> field can have following values:
 <pre>
 Requested
 Accepted
