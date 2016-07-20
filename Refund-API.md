@@ -49,8 +49,15 @@ HTTP Response Codes:<br/>
 {content of data hmac(sha256, (serverApiKey | data | serverApiKey) )}<br/>
 
 
-**Response body:** 
+**Response body:**  <br/>
 <b>status </b> field can have following values:
+<pre>
+Requested
+Accepted
+In_Progress
+Completed
+Rejected
+</pre>
 
 
 <pre> 
