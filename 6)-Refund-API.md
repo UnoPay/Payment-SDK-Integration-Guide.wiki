@@ -52,11 +52,11 @@ HTTP Response Codes:<br/>
 **Response body:**  <br/>
 <b><i>status</i> </b> field can have following values:
 <pre>
-Requested
-Accepted
-In_Progress
-Completed
-Rejected
+REQUESTED
+ACCEPTED
+IN_PROGRESS
+COMPLETED
+REJECTED
 </pre>
 
 
